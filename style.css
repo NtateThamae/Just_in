@@ -1,0 +1,122 @@
+header nav{
+	display: flex;
+	float: right;
+	gap: 20px;
+	border-radius: 50px;
+	border: solid;
+
+
+
+}
+header logo{
+	position: fixed;
+
+}
+header div a {
+	text-decoration: none;
+	background-color: #fff1;
+	border-radius: 50px;
+}
+header a:hover {
+	background-color: gray;
+}
+button a{
+	text-decoration: none;
+	}
+button a:hover{
+	background-color: #fff;
+	color: #000;
+}
+
+*{
+	color: #fff;
+	background-color: #333;
+}
+nav button{
+	height: 20px;
+	width: 30px;
+	display: none;
+	color: #fff;
+}
+footer {
+
+	position: fixed;
+	align-content: center;
+	align-items: center;
+}
+input{
+	border-radius: 20px;
+	width: 400px;
+	height: 20px;
+}
+input[type="textarea"]{
+
+	width: 400px;
+	height: 50px;
+	border-radius: 20px;
+}
+input:focus{
+	background-color: #fff;
+	color: #000;
+}
+input[type="submit"]{
+	width: 200px;
+}
+form {
+	justify-content: center;
+            align-items: center;
+}
+.active-page{
+	background-color: #fff;
+
+}
+
+nav input{
+	display: none;
+}
+span{
+	color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width :460px){
+	nav button{
+		display: block;
+		color: #fff;
+	}
+	header nav a{
+		display: none;
+	}
+	.menu.active a {
+  display: block;
+}
+	nav buton:checked+header nav+nav input button{
+	display: flex;
+
+}
